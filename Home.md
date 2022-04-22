@@ -8,9 +8,11 @@ Welcome to the Lernplattform wiki!
 
 ## HTML
 - Seitentitel sind **am Anfang groß** zu schreiben `Seitenname`
+- HTML-Dateien sind mit **Kleinbuchstaben** zu beginnen `meinehtmlSeite`
 
 ## Dateien
 
-# Ordnerstruktur
+## Ordnerstruktur
+- Ordnernamen sind mit **Kleinbuchstaben** zu beginnen `mein-ordner`
 
 # Code-Styles
