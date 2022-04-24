@@ -2,7 +2,7 @@ Welcome to the Lernplattform wiki!
 
 # Namensgebung
 
-- Leerzeichen in den Namen von Ordnern oder Dateien sind mit einem "_" zu erätzen. **Keine Leerzeilen in den Namen verwenden!** `demo_Datei.txt` `demo_ordner` 
+- Leerzeichen in den Namen von Ordnern oder Dateien sind mit einem "_" zu ersetzen. **Keine Leerzeilen in den Namen verwenden!** `demo_Datei.txt` `demo_ordner` 
 
 ## Java
 - Variablennamen sind in **sprechendem deutsch** zu wählen `variablenname`
