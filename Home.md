@@ -19,3 +19,5 @@ Welcome to the Lernplattform wiki!
 - Ordnernamen sind mit **Kleinbuchstaben** zu beginnen `demo_ordner`
 
 # Code-Styles
+
+![Git-Ablauf](https://media.discordapp.net/attachments/812291671303127101/969211692716290098/unknown.png)
