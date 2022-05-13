@@ -31,7 +31,7 @@ use thidb;
 create table nutzer (
     name varchar(64) primary key,
     email varchar(64) not null,
-	punkte int default 0,
+    punkte int default 0,
     passwort varchar(128) not null,
     admin tinyint(1) not null default 0,
     dateiname varchar(64),
