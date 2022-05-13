@@ -26,7 +26,7 @@ Welcome to the Lernplattform wiki!
 
 ## Nutzer
 
-`use thidb;
+```use thidb;
 create table nutzer (
     name varchar(64) primary key,
     email varchar(64) not null,
@@ -34,15 +34,15 @@ create table nutzer (
     passwort varchar(128) not null,
     admin tinyint(1) not null default 0,
     dateiname varchar(64),
-    bild blob);`
+    bild blob);```
 
 ### Beladung mit Nutzern
 
-`use thidb;
+```use thidb;
 insert into nutzer (name,email,punkte,passwort,admin,dateiname,bild) values
 ('admin','-',0,'apw',1,null,null),
 ('admin2','-',0,'apw',1,null,null),
 ('admin3','-',0,'apw',1,null,null),
 ('Kermit','kermit@sesamstrasse.de',0,'npw',0,null,null),
 ('Susi','susi@sorglos-gmbh.de',0,'npw',0,null,null),
-('Hugo','hugo@demo-domain.com',0,'npw',0,null,null);`
+('Hugo','hugo@demo-domain.com',0,'npw',0,null,null);```
