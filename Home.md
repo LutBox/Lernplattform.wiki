@@ -26,12 +26,7 @@ Welcome to the Lernplattform wiki!
 
 ## Nutzer
 
-`
-/*
- * @author Merlin
- * Tabelle, in der Nutzer mit ihren Daten abgelegt werden koennen.
- */
-use thidb;
+`use thidb;
 create table nutzer (
     name varchar(64) primary key,
     email varchar(64) not null,
@@ -42,11 +37,8 @@ create table nutzer (
     bild blob);`
 
 ### Beladung mit Nutzern
-`
-/*
- * @author Merlin
- * Beladung der Nutzertabelle mit 3 Administratoren und 3 Demo-Nutzern.
- */    
+
+`use thidb;
 insert into nutzer (name,email,punkte,passwort,admin,dateiname,bild) values
 ('admin','-',0,'apw',1,null,null),
 ('admin2','-',0,'apw',1,null,null),
