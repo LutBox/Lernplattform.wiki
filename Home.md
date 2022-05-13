@@ -26,7 +26,7 @@ Welcome to the Lernplattform wiki!
 
 ## Nutzer
 
-```
+```sql
 use thidb;
 create table nutzer (
     name varchar(64) primary key,
@@ -40,7 +40,7 @@ create table nutzer (
 
 ### Beladung mit Nutzern
 
-```
+```sql
 use thidb;
 insert into nutzer (name,email,punkte,passwort,admin,dateiname,bild) values
 ('admin','-',0,'apw',1,null,null),
