@@ -23,8 +23,11 @@ Welcome to the Lernplattform wiki!
 ![Git-Ablauf](https://media.discordapp.net/attachments/812291671303127101/969211692716290098/unknown.png)
 
 # Datenbankschema
+
 ## Nutzer
-`/*
+
+`
+/*
  * @author Merlin
  * Tabelle, in der Nutzer mit ihren Daten abgelegt werden koennen.
  */
@@ -37,8 +40,10 @@ create table nutzer (
     admin tinyint(1) not null default 0,
     dateiname varchar(64),
     bild blob);`
+
 ### Beladung mit Nutzern
-`/*
+`
+/*
  * @author Merlin
  * Beladung der Nutzertabelle mit 3 Administratoren und 3 Demo-Nutzern.
  */    
